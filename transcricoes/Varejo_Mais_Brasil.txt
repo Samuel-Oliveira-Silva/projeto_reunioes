@@ -1,0 +1,13 @@
+Vendedor: Olá Mariana, como estão as coisas na Varejo Mais Brasil? Obrigado por reservar um tempo para conversarmos hoje.
+
+Mariana: Olá, bom dia. Sendo bem transparente com você, a situação está um pouco tensa por aqui. O nosso módulo de faturamento no Protheus está engasgando muito com o novo volume de vendas das nossas lojas físicas. O time de TI está reclamando bastante e, para ser sincera, a diretoria até me pediu para fazer uma cotação com a Oracle para ver se o sistema deles roda mais liso para o nosso tamanho atual.
+
+Vendedor: Poxa, entendo perfeitamente a frustração, Mariana. Nós podemos alocar um arquiteto de soluções sênior amanhã mesmo para otimizar o banco de dados de vocês e resolver esse gargalo de performance no Protheus. Não faz sentido vocês passarem pelo trauma de trocar um ERP inteiro se o problema for apenas configuração de infraestrutura.
+
+Mariana: Seria ótimo se resolvessem isso, porque migrar de ERP é uma dor de cabeça que eu não quero ter agora, mas a pressão está grande. Enfim, mudando de assunto para algo mais positivo, a gente adorou a implementação do Fluig. O pessoal do backoffice está usando muito para aprovações financeiras, e agora a nossa diretora de RH quer automatizar a jornada de admissão de funcionários por lá também.
+
+Vendedor: Que excelente notícia! O Fluig brilha muito no RH.
+
+Mariana: Sim! Vocês conseguem me mandar uma proposta comercial para adicionar mais 50 licenças do Fluig focadas especificamente na área de Gente e Gestão? Nós temos um budget já aprovado de R$ 150.000 para projetos de inovação interna até o fim do semestre, e eu queria usar uma parte desse orçamento para fechar esse projeto do Fluig ainda este mês.
+
+Vendedor: Com certeza! Já vou desenhar essa proposta do Fluig e acionar o arquiteto técnico para o caso do Protheus.
